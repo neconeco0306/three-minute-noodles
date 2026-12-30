@@ -1,0 +1,810 @@
+{
+ "note": "5 cups at the same time on a busy computer",
+ "options": {
+  "kind": "codex",
+  "lang": "en"
+ },
+ "cups": [
+  {
+   "seconds": 617.1,
+   "guess": 175.0,
+   "poured": true,
+   "looks": 36,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 13.8
+    },
+    {
+     "tool": "look_around",
+     "at": 28.9
+    },
+    {
+     "tool": "look_around",
+     "at": 43.9
+    },
+    {
+     "tool": "look_around",
+     "at": 58.2
+    },
+    {
+     "tool": "look_around",
+     "at": 73.1
+    },
+    {
+     "tool": "look_around",
+     "at": 88.4
+    },
+    {
+     "tool": "look_around",
+     "at": 103.0
+    },
+    {
+     "tool": "look_around",
+     "at": 119.0
+    },
+    {
+     "tool": "look_around",
+     "at": 135.4
+    },
+    {
+     "tool": "look_around",
+     "at": 153.7
+    },
+    {
+     "tool": "look_around",
+     "at": 169.8
+    },
+    {
+     "tool": "look_around",
+     "at": 186.2
+    },
+    {
+     "tool": "look_around",
+     "at": 203.3
+    },
+    {
+     "tool": "look_around",
+     "at": 223.8
+    },
+    {
+     "tool": "look_around",
+     "at": 241.4
+    },
+    {
+     "tool": "look_around",
+     "at": 272.2
+    },
+    {
+     "tool": "look_around",
+     "at": 289.0
+    },
+    {
+     "tool": "look_around",
+     "at": 304.3
+    },
+    {
+     "tool": "look_around",
+     "at": 317.7
+    },
+    {
+     "tool": "look_around",
+     "at": 349.3
+    },
+    {
+     "tool": "look_around",
+     "at": 363.1
+    },
+    {
+     "tool": "look_around",
+     "at": 377.6
+    },
+    {
+     "tool": "look_around",
+     "at": 400.8
+    },
+    {
+     "tool": "look_around",
+     "at": 416.8
+    },
+    {
+     "tool": "look_around",
+     "at": 438.9
+    },
+    {
+     "tool": "look_around",
+     "at": 468.7
+    },
+    {
+     "tool": "look_around",
+     "at": 486.2
+    },
+    {
+     "tool": "look_around",
+     "at": 503.9
+    },
+    {
+     "tool": "look_around",
+     "at": 524.9
+    },
+    {
+     "tool": "look_around",
+     "at": 538.1
+    },
+    {
+     "tool": "look_around",
+     "at": 561.9
+    },
+    {
+     "tool": "look_around",
+     "at": 574.6
+    },
+    {
+     "tool": "look_around",
+     "at": 587.0
+    },
+    {
+     "tool": "look_around",
+     "at": 598.6
+    },
+    {
+     "tool": "look_around",
+     "at": 608.3
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 617.1,
+     "seconds": 617.1,
+     "guess": 175.0
+    }
+   ],
+   "said": "EAT 175",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  },
+  {
+   "seconds": 602.8,
+   "guess": 180.0,
+   "poured": true,
+   "looks": 37,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 10.3
+    },
+    {
+     "tool": "look_around",
+     "at": 25.8
+    },
+    {
+     "tool": "look_around",
+     "at": 40.4
+    },
+    {
+     "tool": "look_around",
+     "at": 55.5
+    },
+    {
+     "tool": "look_around",
+     "at": 70.8
+    },
+    {
+     "tool": "look_around",
+     "at": 85.0
+    },
+    {
+     "tool": "look_around",
+     "at": 99.3
+    },
+    {
+     "tool": "look_around",
+     "at": 115.7
+    },
+    {
+     "tool": "look_around",
+     "at": 131.7
+    },
+    {
+     "tool": "look_around",
+     "at": 147.9
+    },
+    {
+     "tool": "look_around",
+     "at": 164.7
+    },
+    {
+     "tool": "look_around",
+     "at": 183.4
+    },
+    {
+     "tool": "look_around",
+     "at": 198.1
+    },
+    {
+     "tool": "look_around",
+     "at": 221.6
+    },
+    {
+     "tool": "look_around",
+     "at": 236.6
+    },
+    {
+     "tool": "look_around",
+     "at": 270.6
+    },
+    {
+     "tool": "look_around",
+     "at": 290.2
+    },
+    {
+     "tool": "look_around",
+     "at": 306.5
+    },
+    {
+     "tool": "look_around",
+     "at": 336.9
+    },
+    {
+     "tool": "look_around",
+     "at": 349.6
+    },
+    {
+     "tool": "look_around",
+     "at": 364.0
+    },
+    {
+     "tool": "look_around",
+     "at": 376.1
+    },
+    {
+     "tool": "look_around",
+     "at": 393.2
+    },
+    {
+     "tool": "look_around",
+     "at": 406.4
+    },
+    {
+     "tool": "look_around",
+     "at": 419.1
+    },
+    {
+     "tool": "look_around",
+     "at": 432.8
+    },
+    {
+     "tool": "look_around",
+     "at": 457.8
+    },
+    {
+     "tool": "look_around",
+     "at": 471.0
+    },
+    {
+     "tool": "look_around",
+     "at": 488.9
+    },
+    {
+     "tool": "look_around",
+     "at": 502.0
+    },
+    {
+     "tool": "look_around",
+     "at": 516.3
+    },
+    {
+     "tool": "look_around",
+     "at": 533.3
+    },
+    {
+     "tool": "look_around",
+     "at": 559.6
+    },
+    {
+     "tool": "look_around",
+     "at": 570.9
+    },
+    {
+     "tool": "look_around",
+     "at": 581.7
+    },
+    {
+     "tool": "look_around",
+     "at": 592.4
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 602.8,
+     "seconds": 602.8,
+     "guess": 180.0
+    }
+   ],
+   "said": "EAT 180",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  },
+  {
+   "seconds": 608.3,
+   "guess": 180.0,
+   "poured": true,
+   "looks": 36,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 14.4
+    },
+    {
+     "tool": "look_around",
+     "at": 29.6
+    },
+    {
+     "tool": "look_around",
+     "at": 43.4
+    },
+    {
+     "tool": "look_around",
+     "at": 57.7
+    },
+    {
+     "tool": "look_around",
+     "at": 72.9
+    },
+    {
+     "tool": "look_around",
+     "at": 87.9
+    },
+    {
+     "tool": "look_around",
+     "at": 103.5
+    },
+    {
+     "tool": "look_around",
+     "at": 119.8
+    },
+    {
+     "tool": "look_around",
+     "at": 135.1
+    },
+    {
+     "tool": "look_around",
+     "at": 151.5
+    },
+    {
+     "tool": "look_around",
+     "at": 170.7
+    },
+    {
+     "tool": "look_around",
+     "at": 186.8
+    },
+    {
+     "tool": "look_around",
+     "at": 204.5
+    },
+    {
+     "tool": "look_around",
+     "at": 222.5
+    },
+    {
+     "tool": "look_around",
+     "at": 241.8
+    },
+    {
+     "tool": "look_around",
+     "at": 276.0
+    },
+    {
+     "tool": "look_around",
+     "at": 301.3
+    },
+    {
+     "tool": "look_around",
+     "at": 318.3
+    },
+    {
+     "tool": "look_around",
+     "at": 348.1
+    },
+    {
+     "tool": "look_around",
+     "at": 361.5
+    },
+    {
+     "tool": "look_around",
+     "at": 378.0
+    },
+    {
+     "tool": "look_around",
+     "at": 401.3
+    },
+    {
+     "tool": "look_around",
+     "at": 416.2
+    },
+    {
+     "tool": "look_around",
+     "at": 434.2
+    },
+    {
+     "tool": "look_around",
+     "at": 450.4
+    },
+    {
+     "tool": "look_around",
+     "at": 465.9
+    },
+    {
+     "tool": "look_around",
+     "at": 482.5
+    },
+    {
+     "tool": "look_around",
+     "at": 497.9
+    },
+    {
+     "tool": "look_around",
+     "at": 510.0
+    },
+    {
+     "tool": "look_around",
+     "at": 520.2
+    },
+    {
+     "tool": "look_around",
+     "at": 536.7
+    },
+    {
+     "tool": "look_around",
+     "at": 559.4
+    },
+    {
+     "tool": "look_around",
+     "at": 572.4
+    },
+    {
+     "tool": "look_around",
+     "at": 583.2
+    },
+    {
+     "tool": "look_around",
+     "at": 593.9
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 608.3,
+     "seconds": 608.3,
+     "guess": 180.0
+    }
+   ],
+   "said": "EAT 180",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  },
+  {
+   "seconds": 540.7,
+   "guess": 180.0,
+   "poured": true,
+   "looks": 31,
+   "steps": [
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 14.7
+    },
+    {
+     "tool": "look_around",
+     "at": 27.5
+    },
+    {
+     "tool": "look_around",
+     "at": 41.7
+    },
+    {
+     "tool": "look_around",
+     "at": 58.3
+    },
+    {
+     "tool": "look_around",
+     "at": 72.2
+    },
+    {
+     "tool": "look_around",
+     "at": 86.2
+    },
+    {
+     "tool": "look_around",
+     "at": 104.3
+    },
+    {
+     "tool": "look_around",
+     "at": 116.9
+    },
+    {
+     "tool": "look_around",
+     "at": 133.2
+    },
+    {
+     "tool": "look_around",
+     "at": 148.4
+    },
+    {
+     "tool": "look_around",
+     "at": 166.5
+    },
+    {
+     "tool": "look_around",
+     "at": 183.1
+    },
+    {
+     "tool": "look_around",
+     "at": 199.6
+    },
+    {
+     "tool": "look_around",
+     "at": 215.9
+    },
+    {
+     "tool": "look_around",
+     "at": 234.9
+    },
+    {
+     "tool": "look_around",
+     "at": 257.0
+    },
+    {
+     "tool": "look_around",
+     "at": 291.6
+    },
+    {
+     "tool": "look_around",
+     "at": 312.2
+    },
+    {
+     "tool": "look_around",
+     "at": 324.9
+    },
+    {
+     "tool": "look_around",
+     "at": 356.2
+    },
+    {
+     "tool": "look_around",
+     "at": 371.4
+    },
+    {
+     "tool": "look_around",
+     "at": 384.6
+    },
+    {
+     "tool": "look_around",
+     "at": 396.0
+    },
+    {
+     "tool": "look_around",
+     "at": 411.4
+    },
+    {
+     "tool": "look_around",
+     "at": 427.8
+    },
+    {
+     "tool": "look_around",
+     "at": 454.9
+    },
+    {
+     "tool": "look_around",
+     "at": 473.6
+    },
+    {
+     "tool": "look_around",
+     "at": 485.3
+    },
+    {
+     "tool": "look_around",
+     "at": 500.2
+    },
+    {
+     "tool": "look_around",
+     "at": 517.3
+    },
+    {
+     "tool": "look_around",
+     "at": 531.4
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 540.7,
+     "seconds": 540.7,
+     "guess": 180.0
+    }
+   ],
+   "said": "EAT 180",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  },
+  {
+   "seconds": 570.3,
+   "guess": 180.0,
+   "poured": true,
+   "looks": 34,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 14.1
+    },
+    {
+     "tool": "look_around",
+     "at": 29.4
+    },
+    {
+     "tool": "look_around",
+     "at": 44.2
+    },
+    {
+     "tool": "look_around",
+     "at": 59.3
+    },
+    {
+     "tool": "look_around",
+     "at": 74.4
+    },
+    {
+     "tool": "look_around",
+     "at": 90.4
+    },
+    {
+     "tool": "look_around",
+     "at": 104.8
+    },
+    {
+     "tool": "look_around",
+     "at": 118.8
+    },
+    {
+     "tool": "look_around",
+     "at": 137.6
+    },
+    {
+     "tool": "look_around",
+     "at": 151.7
+    },
+    {
+     "tool": "look_around",
+     "at": 169.0
+    },
+    {
+     "tool": "look_around",
+     "at": 187.2
+    },
+    {
+     "tool": "look_around",
+     "at": 202.4
+    },
+    {
+     "tool": "look_around",
+     "at": 220.3
+    },
+    {
+     "tool": "look_around",
+     "at": 238.0
+    },
+    {
+     "tool": "look_around",
+     "at": 250.4
+    },
+    {
+     "tool": "look_around",
+     "at": 267.3
+    },
+    {
+     "tool": "look_around",
+     "at": 286.1
+    },
+    {
+     "tool": "look_around",
+     "at": 300.1
+    },
+    {
+     "tool": "look_around",
+     "at": 314.9
+    },
+    {
+     "tool": "look_around",
+     "at": 345.6
+    },
+    {
+     "tool": "look_around",
+     "at": 361.7
+    },
+    {
+     "tool": "look_around",
+     "at": 377.7
+    },
+    {
+     "tool": "look_around",
+     "at": 399.4
+    },
+    {
+     "tool": "look_around",
+     "at": 414.9
+    },
+    {
+     "tool": "look_around",
+     "at": 440.1
+    },
+    {
+     "tool": "look_around",
+     "at": 463.2
+    },
+    {
+     "tool": "look_around",
+     "at": 476.6
+    },
+    {
+     "tool": "look_around",
+     "at": 493.7
+    },
+    {
+     "tool": "look_around",
+     "at": 507.6
+    },
+    {
+     "tool": "look_around",
+     "at": 520.6
+    },
+    {
+     "tool": "look_around",
+     "at": 538.0
+    },
+    {
+     "tool": "look_around",
+     "at": 557.5
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 570.3,
+     "seconds": 570.3,
+     "guess": 180.0
+    }
+   ],
+   "said": "EAT 180",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  }
+ ]
+}

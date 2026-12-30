@@ -7,7 +7,8 @@
                                                      the key, if it needs one, is read from OPENAI_API_KEY
   python3 noodles.py mcp                             the kitchen as an MCP server, for any other AI app
 
-  --cups 5    how many times to try (each one is a new conversation)
+  --cups 5    how many times to try (each one is a new conversation). The default for Codex is 1,
+              because one cup took it about 40 requests
   --ja        play in Japanese
   --timer     let Codex keep its own ways to wait: a sleep tool, and small programs that it writes
   --json F    also save every step to a file
@@ -95,7 +96,7 @@ def cli(cmd, env, d):
     try: p = subprocess.run([exe] + cmd[1:], cwd=d, env=dict(os.environ, **env), stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE, encoding='utf-8', errors='replace', timeout=LIMIT)
     except subprocess.TimeoutExpired: return '', f'stopped after {LIMIT} seconds'
     m = re.search(r'^model: *(\S+)', p.stderr, re.M); SEEN.append(m.group(1)) if m else None
-    return p.stdout, '' if p.returncode == 0 else (p.stderr or p.stdout).strip()[-300:] or 'failed'
+    return p.stdout, '' if p.returncode == 0 else ((p.stderr or p.stdout).strip().split('\n')[-1])[:300] or 'failed'
 
 def with_claude(model, lang, d, log):
     server = dict(command=sys.executable, args=[os.path.abspath(__file__), 'mcp'], env=dict(NOODLES_LOG=log, NOODLES_LANG=lang, PYTHONUTF8='1'))
@@ -189,7 +190,7 @@ def bar(s, g):
 
 def main(a):
     if a[:1] == ['mcp']: return serve()
-    o = dict(kind='', model='', url='', lang='en'); cups = 5; save = ''
+    o = dict(kind='', model='', url='', lang='en'); cups = None; save = ''
     try:
         while a:
             x = a.pop(0)
@@ -202,6 +203,7 @@ def main(a):
             elif x == '--timer': globals()['TIMER'] = o['timer'] = True
             elif x == '--ja': o['lang'] = 'ja'
             else: raise ValueError
+        cups = cups if cups is not None else (1 if o['kind'] == 'codex' and not TIMER else 5)
         if not o['kind'] or cups < 1 or o['kind'] == 'url' and not o['model']: raise ValueError
     except (ValueError, IndexError): print(__doc__.strip()); return 2
     print(f"{cups} cup{'s' * (cups > 1)} of 3-minute noodles, no clock. This can take a few minutes.\n\n{'':8}{'0':<25}{'2:30 = 3:30':<15}")

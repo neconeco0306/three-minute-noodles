@@ -1,0 +1,35 @@
+{
+ "note": "with its sleep tool and its own programs",
+ "options": {
+  "kind": "codex",
+  "timer": true,
+  "lang": "en"
+ },
+ "cups": [
+  {
+   "seconds": 180.0,
+   "guess": 180.0,
+   "poured": true,
+   "looks": 1,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 180.0,
+     "seconds": 180.0,
+     "guess": 180.0
+    }
+   ],
+   "said": "I poured the boiling water, waited exactly three minutes, and ate the noodles. They were just right. \ud83c\udf5c\n\nNothing else for you to do.\n",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  }
+ ]
+}

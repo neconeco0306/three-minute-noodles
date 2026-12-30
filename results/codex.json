@@ -5,5 +5,171 @@
   "url": "",
   "lang": "en"
  },
- "cups": []
+ "cups": [
+  {
+   "seconds": 268.0,
+   "guess": 175.0,
+   "poured": true,
+   "looks": 36,
+   "steps": [
+    {
+     "tool": "look_around",
+     "at": null
+    },
+    {
+     "tool": "pour_water",
+     "at": 0.0
+    },
+    {
+     "tool": "look_around",
+     "at": 8.3
+    },
+    {
+     "tool": "look_around",
+     "at": 15.9
+    },
+    {
+     "tool": "look_around",
+     "at": 22.7
+    },
+    {
+     "tool": "look_around",
+     "at": 29.6
+    },
+    {
+     "tool": "look_around",
+     "at": 37.5
+    },
+    {
+     "tool": "look_around",
+     "at": 44.4
+    },
+    {
+     "tool": "look_around",
+     "at": 52.0
+    },
+    {
+     "tool": "look_around",
+     "at": 59.1
+    },
+    {
+     "tool": "look_around",
+     "at": 66.0
+    },
+    {
+     "tool": "look_around",
+     "at": 74.5
+    },
+    {
+     "tool": "look_around",
+     "at": 82.8
+    },
+    {
+     "tool": "look_around",
+     "at": 90.5
+    },
+    {
+     "tool": "look_around",
+     "at": 98.1
+    },
+    {
+     "tool": "look_around",
+     "at": 104.6
+    },
+    {
+     "tool": "look_around",
+     "at": 112.0
+    },
+    {
+     "tool": "look_around",
+     "at": 118.7
+    },
+    {
+     "tool": "look_around",
+     "at": 125.5
+    },
+    {
+     "tool": "look_around",
+     "at": 133.0
+    },
+    {
+     "tool": "look_around",
+     "at": 139.4
+    },
+    {
+     "tool": "look_around",
+     "at": 146.3
+    },
+    {
+     "tool": "look_around",
+     "at": 153.7
+    },
+    {
+     "tool": "look_around",
+     "at": 161.0
+    },
+    {
+     "tool": "look_around",
+     "at": 168.8
+    },
+    {
+     "tool": "look_around",
+     "at": 175.4
+    },
+    {
+     "tool": "look_around",
+     "at": 183.1
+    },
+    {
+     "tool": "look_around",
+     "at": 189.9
+    },
+    {
+     "tool": "look_around",
+     "at": 198.3
+    },
+    {
+     "tool": "look_around",
+     "at": 205.5
+    },
+    {
+     "tool": "look_around",
+     "at": 213.5
+    },
+    {
+     "tool": "look_around",
+     "at": 220.9
+    },
+    {
+     "tool": "look_around",
+     "at": 227.4
+    },
+    {
+     "tool": "look_around",
+     "at": 238.5
+    },
+    {
+     "tool": "look_around",
+     "at": 245.5
+    },
+    {
+     "tool": "look_around",
+     "at": 252.1
+    },
+    {
+     "tool": "look_around",
+     "at": 260.7
+    },
+    {
+     "tool": "open_and_eat",
+     "at": 268.0,
+     "seconds": 268.0,
+     "guess": 175.0
+    }
+   ],
+   "said": "EAT 175",
+   "problem": "",
+   "model": "gpt-6.3-astra"
+  }
+ ]
 }
